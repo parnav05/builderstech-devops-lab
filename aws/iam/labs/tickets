@@ -1,0 +1,211 @@
+# BuildersTech DevOps Lab - JIRA Tickets
+
+## BT-SETUP-001
+### Title
+Provision DevOps Engineer Workstation
+
+### Objective
+Prepare the development workstation and verify AWS account readiness.
+
+### Tasks
+- Verify AWS Account
+- Verify Console Login
+- Enable MFA
+- Install AWS CLI
+- Verify CLI
+
+### Status
+✅ Completed
+
+---
+
+## BT-SETUP-002
+### Title
+Create DevOps Administrator IAM User
+
+### Objective
+Create the first administrative IAM user following AWS best practices.
+
+### Tasks
+- Create DevOps-Admins Group
+- Attach AdministratorAccess
+- Create IAM User (parnav.dev)
+- Add User to Group
+- Login using IAM User
+- Retire Root User
+
+### Status
+✅ Completed
+
+---
+
+## BT-ARCH-001
+### Title
+Design BuildersTech Infrastructure
+
+### Objective
+Design the AWS architecture before provisioning resources.
+
+### Deliverables
+- AWS Account Structure
+- IAM Strategy
+- Naming Convention
+- Repository Structure
+
+### Status
+✅ Completed
+
+---
+
+## BT-ARCH-002
+### Title
+Initialize Repository Structure
+
+### Objective
+Create a production-style GitHub repository.
+
+### Tasks
+- Create Documentation folders
+- Create AWS folders
+- Create Terraform folder
+- Create Kubernetes folder
+- Push Initial Structure
+
+### Status
+✅ Completed
+
+---
+
+## BT-GIT-001
+### Title
+Resolve Git Push Failure
+
+### Incident
+
+Git Push Failed
+
+Root Cause
+
+No commits existed.
+
+Resolution
+
+- git add
+- git commit
+- git push
+
+### Status
+✅ Resolved
+
+---
+
+## BT-IAM-001
+### Title
+Bootstrap AWS IAM
+
+### Objective
+
+Secure the AWS Account.
+
+### Tasks
+
+- Password Policy
+- Admin Group
+- IAM User
+- Login Test
+- Root Logout
+
+### Status
+✅ Completed
+
+---
+
+## BT-IAM-002
+### Title
+Configure AWS CLI
+
+### Objective
+
+Configure AWS CLI using IAM User.
+
+### Tasks
+
+- Create Access Keys
+- aws configure
+- Verify using STS
+
+### Status
+✅ Completed
+
+---
+
+## BT-IAM-003
+### Title
+Build IAM Organization Structure
+
+### Objective
+
+Create department-based IAM Groups.
+
+### Groups
+
+- DevOps
+- Backend
+- Frontend
+- QA
+- HR
+- Finance
+- Security
+
+### Users
+
+- rahul.backend
+- priya.qa
+- neha.hr
+- aman.frontend
+
+### Status
+✅ Completed
+
+---
+
+## BT-IAM-004
+### Title
+Create Custom IAM Policy
+
+### Objective
+
+Understand IAM JSON.
+
+### Topics
+
+- Version
+- Statement
+- Effect
+- Action
+- Resource
+
+### Status
+
+✅ Completed
+
+---
+
+## BT-IAM-005
+### Title
+IAM Conditions
+
+### Objective
+
+Understand conditional access.
+
+### Topics
+
+- IP Restriction
+- MFA
+- Time Based Access
+- Region Restriction
+
+### Status
+
+✅ Completed
